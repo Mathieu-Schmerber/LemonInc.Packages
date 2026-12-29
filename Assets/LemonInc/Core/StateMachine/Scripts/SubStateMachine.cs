@@ -65,8 +65,7 @@ namespace LemonInc.Core.StateMachine
 
         public void OnExit()
         {
-            //CurrentState?.OnExit();
-            SwitchToState(null);
+            SwitchToStateNode(null);
             Exit();
         }
 
